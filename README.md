@@ -134,25 +134,4 @@
 
 ---
 
-## All Time Stats
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=RyanKeshary&color=4ade80&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=RyanKeshary&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true" alt="Ryan's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RyanKeshary&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=RyanKeshary&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=RyanKeshary&theme=flat&no-frame=true&no-bg=true&margin-w=8&column=6" alt="GitHub trophies" />
-</p>
-
----
-
 > **You don't have to be a master at something. You just have to be better at it than most people are willing to be.**
