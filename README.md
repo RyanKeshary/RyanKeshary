@@ -4,7 +4,9 @@
 
 <p align="center">
   <strong>I am Ryan.</strong><br />
-  God of Blunders · Prince of Claude · Burdened with glorious purpose…
+  God of Blunders.<br />
+  Prince of Claude.<br />
+  Burdened with glorious purpose…
 </p>
 
 <p align="center">
@@ -21,12 +23,12 @@
 </p>
 
 <p align="center">
-  <strong>🏆 7× Hackathon Winner</strong>
+  <img src="https://komarev.com/ghpvc/?username=RyanKeshary&color=4ade80&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
 ---
 
-## Selected Work
+## One of the Finests
 
 <table>
   <tr>
