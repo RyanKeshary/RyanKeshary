@@ -22,10 +22,6 @@
   <a href="mailto:ryankeshary@gmail.com">Email</a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=RyanKeshary&color=4ade80&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
-</p>
-
 ---
 
 ## One of the Finests
@@ -33,7 +29,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>📚 Watch Later — Autonomous Reel Knowledge Vault</h3>
+      <h3><img src="./assets/watch-later.jpg" width="22" height="22" align="absmiddle" /> Watch Later — Autonomous Reel Knowledge Vault</h3>
       <p><em>Actively building</em></p>
       <p>
         An Android app that captures Instagram Reels shared to it, saves them offline, and syncs them to a personal knowledge library when connectivity returns. A backend worker extracts Reel metadata and uses Groq's Llama 3 to generate categories, subcategories, and summaries; a Next.js dashboard makes saved content searchable and filterable.
@@ -60,11 +56,11 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>Founder — IconixPixels</strong><br />
+      <img src="./assets/iconixpixels.png" width="22" height="22" align="absmiddle" /> <strong>Founder — IconixPixels</strong><br />
       Founded a digital agency delivering end-to-end websites and full-stack solutions, from client conversations and planning to development and deployment. <strong>Turning ideas into products, and products into something people can use.</strong>
     </td>
     <td width="50%" valign="top">
-      <strong>Co-Founder — Perocaro</strong><br />
+      <img src="./assets/perocaro.jpg" width="22" height="22" align="absmiddle" /> <strong>Co-Founder — Perocaro</strong><br />
       Building an AI-powered pet care ecosystem, with a focus on useful healthcare experiences, intelligent features, and a scalable full-stack platform.
     </td>
   </tr>
@@ -74,9 +70,9 @@
 
 ## Current Priorities
 
-- ⚙️🤖 **DevOps & Robotics** — deployment, infrastructure, automation, reliability, and connecting software with the physical world.
-- 🧠 **Autonomous AI Systems** — yes, the Ultron ambition is still alive.
-- 📺 **Finish Prison Break** — a critical dependency.
+- DevOps & Robotics
+- Autonomous AI Systems
+- Finish Prison Break
 
 ---
 
@@ -149,6 +145,10 @@
 ---
 
 ## All Time Stats
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=RyanKeshary&color=4ade80&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
+</p>
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=RyanKeshary&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true" alt="Ryan's GitHub stats" />
