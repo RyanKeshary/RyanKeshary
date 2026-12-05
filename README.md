@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  I build applications, intelligent systems, and digital products around problems I want to solve — or problems the world desperately needs solved 😋.<br />
+  I build applications, intelligent systems, and digital products around problems I want to solve, or problems the world desperately needs solved 😋.<br />
   <strong>My goal is to bring Ultron to reality.</strong>
 </p>
 
@@ -29,22 +29,20 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><img src="./assets/watch-later.jpg" width="22" height="22" align="absmiddle" /> Watch Later — Autonomous Reel Knowledge Vault</h3>
+      <h3><img src="./assets/watch-later.jpg" width="22" height="22" align="absmiddle" /> Watch Later · Autonomous Reel Knowledge Vault</h3>
       <p><em>Actively building</em></p>
       <p>
         An Android app that captures Instagram Reels shared to it, saves them offline, and syncs them to a personal knowledge library when connectivity returns. A backend worker extracts Reel metadata and uses Groq's Llama 3 to generate categories, subcategories, and summaries; a Next.js dashboard makes saved content searchable and filterable.
       </p>
       <p><strong>Turn an endless feed of things you meant to remember into a library you can actually use.</strong></p>
-      <p><code>Kotlin</code> <code>Jetpack Compose</code> <code>Room</code> <code>WorkManager</code> <code>Next.js</code> <code>TypeScript</code> <code>Cloudflare Workers</code> <code>Supabase</code> <code>PostgreSQL</code> <code>Groq AI</code> <code>Llama 3</code> <code>Tailwind CSS</code> <code>WebGL</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🌍 CrisisMitra — Offline-First Emergency Response</h3>
-      <p><em>Built in 24 hours</em></p>
+      <h3>🌍 CrisisMitra · Offline-First Emergency Response</h3>
+      <p><em>Hackathon winner</em></p>
       <p>
         Helps civilians, volunteers, and authorities coordinate during disasters through SOS alerts, live incident maps, and a command dashboard. It queues SOS requests offline and syncs them when connectivity returns, with 13-language support to make emergency coordination more accessible.
       </p>
       <p><strong>Technology should still work when the network doesn't.</strong></p>
-      <p><code>HTML5</code> <code>CSS3</code> <code>Tailwind CSS</code> <code>JavaScript</code> <code>Leaflet.js</code> <code>LocalStorage</code> <code>Python</code> <code>FastAPI</code></p>
     </td>
   </tr>
 </table>
@@ -56,23 +54,15 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/iconixpixels.png" width="22" height="22" align="absmiddle" /> <strong>Founder — IconixPixels</strong><br />
+      <img src="./assets/iconixpixels.png" width="22" height="22" align="absmiddle" /> <strong>Founder, IconixPixels</strong><br />
       Founded a digital agency delivering end-to-end websites and full-stack solutions, from client conversations and planning to development and deployment. <strong>Turning ideas into products, and products into something people can use.</strong>
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/perocaro.jpg" width="22" height="22" align="absmiddle" /> <strong>Co-Founder — Perocaro</strong><br />
+      <img src="./assets/perocaro.jpg" width="22" height="22" align="absmiddle" /> <strong>Co-Founder, Perocaro</strong><br />
       Building an AI-powered pet care ecosystem, with a focus on useful healthcare experiences, intelligent features, and a scalable full-stack platform.
     </td>
   </tr>
 </table>
-
----
-
-## Current Priorities
-
-- DevOps & Robotics
-- Autonomous AI Systems
-- Finish Prison Break
 
 ---
 
