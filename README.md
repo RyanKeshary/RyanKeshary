@@ -86,13 +86,13 @@ Worked on client websites and web applications, building responsive frontend fea
 `Node.js` `Express.js` `FastAPI` `REST APIs` `CRUD Applications` `JWT Authentication` `Role-Based Access Control` `OAuth 2.0 (PKCE)` `API Integration` `WebSockets` `WebRTC` `Server-Sent Events (SSE)` `Real-Time Collaboration` `Yjs CRDT` `Webhooks`
 
 **Databases & Data**  
-`PostgreSQL` `MongoDB` `Supabase` `Row Level Security (RLS)` `Prisma ORM` `Redis` `LocalStorage`
+`PostgreSQL` `MongoDB` `Supabase` `Firebase` `Row Level Security (RLS)` `Prisma ORM` `Redis` `LocalStorage`
 
 **AI & Automation**  
 `AI/LLM Integration` `AI Agents` `Groq API` `Llama 3` `Workflow Automation` `n8n`
 
 **Infrastructure & Developer Tools**  
-`Git` `GitHub` `Docker` `Linux` `VS Code` `Postman` `Chrome DevTools` `Vercel` `Render` `Railway` `Cloudflare` `Agile Methodologies`
+`Git` `GitHub` `NPM` `Docker` `Linux` `VS Code` `Postman` `Chrome DevTools` `Vercel` `Render` `Railway` `Cloudflare` `Agile Methodologies`
 
 **Mobile, Offline & Hardware**  
 `Kotlin` `Jetpack Compose` `Room` `WorkManager` `Offline-First Architecture` `Localization (i18n)` `LoRa`
