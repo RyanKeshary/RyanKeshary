@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./ascii-loki.gif" alt="ASCII Video" width="100%" />
+  <img src="./ascii-loki.webp" alt="ASCII Video" width="100%" />
 </p>
 
 <p align="center">
